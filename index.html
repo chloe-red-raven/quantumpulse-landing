@@ -15,13 +15,26 @@
   input::placeholder { color: #8A80A0; }
   @keyframes qp-pulse { 0% { stroke-dashoffset: 240; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -240; } }
   .qp-pulse-line { stroke-dasharray: 240; animation: qp-pulse 3.2s ease-in-out infinite; }
+
+  @media (max-width: 640px) {
+    .qp-header { padding: 16px 20px !important; }
+    .qp-hero { padding: 56px 20px 40px !important; }
+    .qp-h1 { font-size: 34px !important; }
+    .qp-subhead { font-size: 16px !important; }
+    .qp-section { padding: 48px 20px 0 !important; }
+    .qp-cards { grid-template-columns: 1fr !important; gap: 16px !important; }
+    .qp-card { padding: 20px !important; }
+    .qp-h2 { font-size: 22px !important; }
+    .qp-inbox-section { padding: 20px 20px 0 !important; }
+    .qp-inbox-body { padding: 20px !important; }
+  }
 </style>
 </head>
 <body>
 
 <div style="width: 100%; max-width: 100%; box-sizing: border-box; display: flex; flex-direction: column;">
 
-  <header style="display: flex; align-items: center; justify-content: space-between; padding: 24px 64px; border-bottom: 1px solid #E7DFF0; flex-wrap: wrap; gap: 16px; background: #FFFFFF;">
+  <header class="qp-header" style="display: flex; align-items: center; justify-content: space-between; padding: 24px 64px; border-bottom: 1px solid #E7DFF0; flex-wrap: wrap; gap: 16px; background: #FFFFFF;">
     <div style="display: flex; align-items: center; gap: 10px;">
       <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
         <path d="M2 15 H9 L12 6 L17 24 L20 15 H28" stroke="#5B2A86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -31,7 +44,7 @@
     <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5B2A86; background: #F4EEFA; padding: 6px 14px; border-radius: 999px;">Weekly · Free</span>
   </header>
 
-  <section style="position: relative; overflow: hidden; background: linear-gradient(135deg, #2B1140 0%, #18121F 72%); padding: 100px 64px 72px; display: flex; flex-direction: column; align-items: center; text-align: center;">
+  <section class="qp-hero" style="position: relative; overflow: hidden; background: linear-gradient(135deg, #2B1140 0%, #18121F 72%); padding: 100px 64px 72px; display: flex; flex-direction: column; align-items: center; text-align: center;">
 
     <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.16;" preserveAspectRatio="none" viewBox="0 0 1280 620">
       <g stroke="#FFFFFF" stroke-width="1">
@@ -70,41 +83,24 @@
 
     <div style="position: relative; max-width: 740px; display: flex; flex-direction: column; align-items: center; gap: 22px;">
       <span class="qp-sg" style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #C9A6E6;">Quantum computing, weekly</span>
-      <h1 class="qp-sg" style="margin: 0; font-size: 60px; line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; color: #FFFFFF;">The Quantum Pulse</h1>
+      <h1 class="qp-sg qp-h1" style="margin: 0; font-size: 60px; line-height: 1.06; font-weight: 700; letter-spacing: -0.02em; color: #FFFFFF;">The Quantum Pulse</h1>
 
       <svg width="320" height="40" viewBox="0 0 320 40" aria-hidden="true">
         <path class="qp-pulse-line" d="M0 20 H110 L125 6 L140 34 L155 12 L165 20 H320" fill="none" stroke="#C9A6E6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
 
-      <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #D8CBE8; max-width: 540px;">The week's quantum computing news, filtered for the people who build with it, fund it, or compete against it.</p>
+      <p class="qp-subhead" style="margin: 0; font-size: 19px; line-height: 1.55; color: #D8CBE8; max-width: 540px;">The week's quantum computing news, filtered for the people who build with it, fund it, or compete against it.</p>
 
       <div style="margin-top: 12px; width: 100%; max-width: 520px; background: #FFFFFF; border-radius: 18px; padding: 10px; box-shadow: 0 20px 50px rgba(20, 8, 40, 0.35);">
         <iframe width="100%" height="305" src="https://76df46f3.sibforms.com/v2/serve/MUIFAD5AJwDUFXgfshBTXYKTmjp1_e2J4C70Zvg71zIef1ZNP3huJVPoWsB-1-Gubdx2f58zQJUFXqSHNyBxB_xwelMqnaBobQtlFxTjvFyKyaUUUcq_ptDuY9uQzy74LrEovsgsg7JLTpSw6GWlZRb_hdVltmKKMR39IJbQ_6SJo8phvjVR-kLLHWMbvbpXs2o2OvNjxs-vzO8cSg==" frameborder="0" scrolling="auto" style="display: block; width: 100%; max-width: 100%; border-radius: 12px;"></iframe>
       </div>
-
-      <div style="margin-top: 20px; display: flex; align-items: center; gap: 28px; flex-wrap: wrap; justify-content: center;">
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-          <span class="qp-sg" style="font-size: 28px; font-weight: 700; color: #FFFFFF;">A few</span>
-          <span style="font-size: 12px; color: #B9A9CC;">stories that matter</span>
-        </div>
-        <span style="width: 1px; height: 32px; background: #4A3760;"></span>
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-          <span class="qp-sg" style="font-size: 28px; font-weight: 700; color: #FFFFFF;">5 min</span>
-          <span style="font-size: 12px; color: #B9A9CC;">to read, not skim</span>
-        </div>
-        <span style="width: 1px; height: 32px; background: #4A3760;"></span>
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 2px;">
-          <span class="qp-sg" style="font-size: 28px; font-weight: 700; color: #FFFFFF;">1</span>
-          <span style="font-size: 12px; color: #B9A9CC;">email, once a week</span>
-        </div>
-      </div>
     </div>
   </section>
 
-  <section style="padding: 88px 24px 0; display: flex; justify-content: center;">
-    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 1040px; width: 100%;">
+  <section class="qp-section" style="padding: 88px 24px 0; display: flex; justify-content: center;">
+    <div class="qp-cards" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 1040px; width: 100%;">
 
-      <div style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+      <div class="qp-card" style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
         <span style="width: 48px; height: 48px; border-radius: 999px; background: #5B2A86; display: flex; align-items: center; justify-content: center;">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M9 3h6M10 3v6l-5.2 9.1A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.9L14 9V3" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -114,7 +110,7 @@
         <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A4458;">Research, funding and policy stories, each with a plain "why it matters," not just a headline.</p>
       </div>
 
-      <div style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+      <div class="qp-card" style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
         <span style="width: 48px; height: 48px; border-radius: 999px; background: #0C4A6E; display: flex; align-items: center; justify-content: center;">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
@@ -125,7 +121,7 @@
         <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A4458;">No recycled press releases or filler. If a story's in, it's because it moves the needle.</p>
       </div>
 
-      <div style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+      <div class="qp-card" style="background: #FFFFFF; border: 1px solid #E7DFF0; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
         <span style="width: 48px; height: 48px; border-radius: 999px; background: #92400E; display: flex; align-items: center; justify-content: center;">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <circle cx="12" cy="12" r="9" stroke="#FFFFFF" stroke-width="1.8"/>
@@ -140,14 +136,14 @@
     </div>
   </section>
 
-  <section style="padding: 88px 24px 0; display: flex; justify-content: center;">
+  <section class="qp-section" style="padding: 88px 24px 0; display: flex; justify-content: center;">
     <div style="max-width: 640px; width: 100%; display: flex; flex-direction: column; gap: 6px; text-align: center; align-items: center;">
       <span class="qp-sg" style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5B2A86;">What you'll get</span>
-      <h2 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.01em;">Exactly what lands in your inbox</h2>
+      <h2 class="qp-h2" style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.01em;">Exactly what lands in your inbox</h2>
     </div>
   </section>
 
-  <section style="padding: 28px 24px 0; display: flex; justify-content: center;">
+  <section class="qp-inbox-section" style="padding: 28px 24px 0; display: flex; justify-content: center;">
     <div style="max-width: 640px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 48px rgba(24, 18, 31, 0.12); border: 1px solid #E7DFF0;">
       <div style="background: #EFEAF5; padding: 12px 18px; display: flex; align-items: center; gap: 8px;">
         <span style="width: 10px; height: 10px; border-radius: 999px; background: #E09999; display: inline-block;"></span>
@@ -158,7 +154,7 @@
         <span style="font-size: 12px; color: #6B6478;">From: The Quantum Pulse &lt;newsletter@quantumpulse.uk&gt;</span>
         <span style="font-size: 14px; font-weight: 700;">The Quantum Pulse — 9 December 2026</span>
       </div>
-      <div style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
+      <div class="qp-inbox-body" style="background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 10px;">
         <span style="display: inline-block; width: fit-content; background: #5B2A86; color: #FFFFFF; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.04em;">Research</span>
         <h3 style="margin: 0; font-size: 18px; font-weight: 700;">Qarakal Quantum resets a qubit in 68 nanoseconds, 45x faster than the standard method</h3>
         <p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A4458;">A parametric flux-modulated reset returns a superconducting qubit to its ground state without needing measurement feedback, the kind of unglamorous engineering gain that compounds at scale.</p>
