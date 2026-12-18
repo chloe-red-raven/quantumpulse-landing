@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary — The Quantum Pulse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #FAF8FC; font-family: 'Inter', system-ui, sans-serif; color: #18121F; }
+  a { color: #5B2A86; }
+  a:hover { color: #3F1D61; }
+  .qp-sg { font-family: 'Space Grotesk', system-ui, sans-serif; }
+  .term-block { scroll-margin-top: 90px; }
+
+  @media (max-width: 640px) {
+    .qp-header { padding: 16px 20px !important; }
+    .qp-hero { padding: 40px 20px 32px !important; }
+    .qp-h1 { font-size: 28px !important; }
+    .qp-subhead { font-size: 15px !important; }
+    .qp-section { padding: 32px 20px 0 !important; }
+    .qp-term-title { font-size: 18px !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="qp-header" style="display: flex; align-items: center; justify-content: space-between; padding: 24px 64px; border-bottom: 1px solid #E7DFF0; flex-wrap: wrap; gap: 16px; background: #FFFFFF;">
+  <a href="https://quantumpulse.uk/" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+    <svg width="26" height="26" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+      <path d="M2 15 H9 L12 6 L17 24 L20 15 H28" stroke="#5B2A86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span class="qp-sg" style="font-weight: 700; font-size: 18px; letter-spacing: -0.01em; color: #18121F;">The Quantum Pulse</span>
+  </a>
+  <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5B2A86; background: #F4EEFA; padding: 6px 14px; border-radius: 999px;">Glossary</span>
+</header>
+
+<section class="qp-hero" style="background: linear-gradient(135deg, #2B1140 0%, #18121F 72%); padding: 64px 64px 48px; display: flex; flex-direction: column; align-items: center; text-align: center;">
+  <div style="max-width: 640px; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+    <span class="qp-sg" style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #C9A6E6;">Plain English, promise</span>
+    <h1 class="qp-sg qp-h1" style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; color: #FFFFFF;">The jargon, explained properly</h1>
+    <p class="qp-subhead" style="margin: 0; font-size: 17px; line-height: 1.55; color: #D8CBE8;">Every technical term in The Quantum Pulse links here. No physics degree required, just click a word you don't recognise and come straight back.</p>
+  </div>
+</section>
+
+<section class="qp-section" style="padding: 48px 24px 0; display: flex; justify-content: center;">
+  <div style="max-width: 680px; width: 100%; display: flex; flex-direction: column;">
+
+    <div class="term-block" id="qubit" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Qubit</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">The basic unit of information in a quantum computer, like a bit in a normal computer. A regular bit is either a 0 or a 1. A qubit can be a mix of both at the same time, which is part of what makes quantum computers useful for certain problems.</p>
+    </div>
+
+    <div class="term-block" id="superposition" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Superposition</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">The quantum trick of being in more than one state at once. A qubit in superposition isn't simply 0 or 1, it's some combination of the two, until it gets measured.</p>
+    </div>
+
+    <div class="term-block" id="entanglement" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Quantum entanglement</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A link between two or more qubits where what happens to one instantly affects the other, even if they're far apart. It's one of the main ingredients that gives quantum computers their edge.</p>
+    </div>
+
+    <div class="term-block" id="decoherence" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Decoherence</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">What happens when a qubit loses its delicate quantum state because of heat, noise or interference from its surroundings. It's the main reason quantum computers are so hard to build.</p>
+    </div>
+
+    <div class="term-block" id="coherence-time" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Coherence time</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">How long a qubit can hold its quantum state before decoherence ruins it. Longer coherence times mean a computer can run more complex calculations before things fall apart.</p>
+    </div>
+
+    <div class="term-block" id="logical-qubit" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Logical qubit</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A qubit built by combining several imperfect physical qubits so the group corrects each other's errors, acting as one reliable qubit. Logical qubits are the building block of large-scale, genuinely useful quantum computers.</p>
+    </div>
+
+    <div class="term-block" id="quantum-error-correction" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Quantum error correction (QEC)</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A set of techniques for catching and fixing the mistakes that happen constantly in a quantum computer, without directly measuring (and so disturbing) the fragile qubits. Without it, quantum computers would be too unreliable to trust with real work.</p>
+    </div>
+
+    <div class="term-block" id="fault-tolerance" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Fault tolerance</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A system's ability to keep working correctly even when some of its parts make mistakes. A fault-tolerant quantum computer can run long, complicated calculations reliably despite the inevitable qubit errors.</p>
+    </div>
+
+    <div class="term-block" id="superconducting-qubit" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Superconducting qubit</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A qubit made from tiny electrical circuits cooled to close to absolute zero, so electricity flows with no resistance. It's the approach used by companies like Google and IBM.</p>
+    </div>
+
+    <div class="term-block" id="trapped-ion-qubit" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Trapped-ion qubit</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A qubit made from a single charged atom held in place by electric fields and controlled with lasers. It's a rival approach to superconducting qubits, used by companies like IonQ and Quantinuum.</p>
+    </div>
+
+    <div class="term-block" id="cat-qubit" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Cat qubit</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A newer type of qubit engineered so that one common kind of error almost never happens, in exchange for being more prone to a different, easier-to-fix kind of error. Named after Schrödinger's cat.</p>
+    </div>
+
+    <div class="term-block" id="quantum-annealing" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Quantum annealing</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A specialised style of quantum computing built for finding the best solution among a huge number of options, like the most efficient delivery route, rather than general-purpose computing. D-Wave is the best-known company using this method.</p>
+    </div>
+
+    <div class="term-block" id="gate-based-quantum-computer" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Gate-based quantum computer</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">The more general-purpose style of quantum computer. It builds calculations out of a sequence of precise operations, called gates, applied to qubits, similar in spirit to how a classical computer chains together logic gates.</p>
+    </div>
+
+    <div class="term-block" id="nisq" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">NISQ</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">Short for Noisy Intermediate-Scale Quantum. It describes today's generation of quantum computers: too small and too error-prone yet to beat classical computers at most useful tasks, but big enough to experiment with.</p>
+    </div>
+
+    <div class="term-block" id="quantum-advantage" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Quantum advantage</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">The point at which a quantum computer solves a real, useful problem faster or better than the best classical computer could. It's the industry's big milestone, still mostly ahead of us for practical problems.</p>
+    </div>
+
+    <div class="term-block" id="quantum-volume" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Quantum volume</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">A single score some companies use to summarise how powerful a quantum computer is, combining how many qubits it has with how reliably they work together. Higher is better, but it isn't the only measure that matters.</p>
+    </div>
+
+    <div class="term-block" id="hybrid-quantum-classical" style="padding: 20px 0; border-bottom: 1px solid #E7DFF0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Hybrid quantum-classical computing</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">Using a quantum computer and a normal computer together, where each handles the part of a problem it's best at. Most real-world quantum computing today works this way, rather than running entirely on a quantum machine.</p>
+    </div>
+
+    <div class="term-block" id="post-quantum-cryptography" style="padding: 20px 0;">
+      <h3 class="qp-sg qp-term-title" style="margin: 0 0 8px; font-size: 19px; font-weight: 700;">Post-quantum cryptography</h3>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4458;">New types of encryption designed to stay secure even once powerful quantum computers exist, since a strong enough quantum computer could theoretically crack much of today's encryption. Governments and companies are already starting to switch over.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer style="margin-top: 64px; padding: 36px 24px; border-top: 1px solid #E7DFF0; text-align: center; display: flex; flex-direction: column; gap: 6px;">
+  <span style="font-size: 13px; color: #6B6478;">&copy; The Quantum Pulse</span>
+  <span style="font-size: 13px; color: #6B6478;"><a href="https://quantumpulse.uk/" style="color: #6B6478; text-decoration: underline;">Back to quantumpulse.uk</a></span>
+</footer>
+
+</body>
+</html>
